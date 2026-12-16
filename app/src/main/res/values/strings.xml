@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Noticias y Revistas UTEQ</string>
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_noticias">Noticias UTEQ</string>
+    <string name="nav_revistas">Revistas UTEQ</string>
+    <string name="nav_videos">Videos UTEQ</string>
+    <string name="nav_tiktok">TikTok UTEQ</string>
+    <string name="title_noticias">Noticias UTEQ</string>
+    <string name="title_videos">Videos UTEQ</string>
+    <string name="title_revistas">Revistas UTEQ</string>
+    <string name="leer_noticia">Leer noticia completa</string>
+    <string name="ver_video">Reproducir video</string>
+    <string name="ver_revista">Visualizar revista</string>
+    <string name="fecha_publicacion">Publicado el: %1$s</string>
+    <string name="anio_mes_revista">Año: %1$d - Mes: %2$s</string>
+    <string name="cargando">Cargando información...</string>
+    <string name="error_carga">Error al cargar datos. Tocar para reintentar.</string>
+    <string name="reintentar">Reintentar</string>
+    <string name="sin_datos">No se encontraron elementos.</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/group_main" android:checkableBehavior="single">
+        <item
+            android:id="@+id/homeFragment"
+            android:icon="@drawable/home"
+            android:title="Inicio" />
+        <item
+            android:id="@+id/noticiasFragment"
+            android:icon="@drawable/noticias"
+            android:title="Noticias UTEQ" />
+        <item
+            android:id="@+id/revistasFragment"
+            android:icon="@drawable/revista"
+            android:title="Revistas UTEQ" />
+    </group>
+
+    <item android:title="Redes Sociales">
+        <menu>
+            <group android:id="@+id/group_social" android:checkableBehavior="single">
+                <item
+                    android:id="@+id/videosFragment"
+                    android:icon="@drawable/youtube"
+                    android:title="Videos UTEQ" />
+                <item
+                    android:id="@+id/tiktokFragment"
+                    android:icon="@drawable/tiktok"
+                    android:title="TikTok UTEQ" />
+            </group>
+        </menu>
+    </item>
+</menu>

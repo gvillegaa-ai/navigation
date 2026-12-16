@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="32dp" />
+
+        <!-- Escudo UTEQ -->
+        <ImageView
+            android:id="@+id/imgEscudoHome"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:adjustViewBounds="true"
+            android:contentDescription="Escudo UTEQ"
+            android:scaleType="fitCenter"
+            android:src="@drawable/escudouteq" />
+
+        <!-- Titulo App UTEQ -->
+        <TextView
+            android:id="@+id/txtTituloHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="App UTEQ"
+            android:textColor="#0F522E"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <!-- Descripcion -->
+        <TextView
+            android:id="@+id/txtSubtituloHome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:paddingHorizontal="16dp"
+            android:text="Abre el menú lateral para cambiar de sección."
+            android:textColor="#555555"
+            android:textSize="15.5sp" />
+
+        <!-- Boton Abrir Menu Lateral -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAbrirMenu"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:backgroundTint="#0F522E"
+            android:paddingHorizontal="36dp"
+            android:paddingVertical="14dp"
+            android:text="Abrir menú lateral"
+            android:textColor="#FFFFFF"
+            android:textSize="15.5sp"
+            android:textStyle="bold"
+            app:cornerRadius="24dp"
+            app:strokeColor="#FDB913"
+            app:strokeWidth="1.5dp" />
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>
